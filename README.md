@@ -40,3 +40,7 @@ Deploy Kali Linux as a virtual machine for Linux fundamentals and penetration-te
 - Practise Linux filesystem navigation and permission management.
 - Continue the TryHackMe Junior Penetration Tester pathway.
 - Build an isolated network for future authorised penetration-testing labs.
+
+## Additional home-lab projects
+
+- [Local AI deployment: privacy, security and reliability](projects/local-ai-deployment/README.md) — Windows-based local inference, controlled web research, model supply-chain precautions and reliability troubleshooting (December 2026).
